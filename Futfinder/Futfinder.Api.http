@@ -1,0 +1,6 @@
+@Futfinder_HostAddress = http://localhost:5105
+
+GET {{Futfinder_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
